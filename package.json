@@ -1,0 +1,27 @@
+{
+  "name": "ensayo-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build":"tsc",
+    "dev":"ts-node src/tarea",
+    "main2": "ts-node src/trasacciones",
+    "main3": "ts-node src/trasacciones",
+    "main4": "ts-node src/trasacciones",
+    "main5": "ts-node src/trasacciones",
+    "main6": "ts-node src/trasacciones",
+    "main7": "ts-node src/trasacciones",
+    "main8": "ts-node src/trasacciones",
+    "main9": "ts-node src/trasacciones",
+    "main10": "ts-node src/trasacciones"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.7.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
